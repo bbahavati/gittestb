@@ -9,6 +9,5 @@ http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/htt
 	</http:listener-config>
 	<flow name="gittestbFlow" doc:id="e8b70cba-47a4-4a49-b2ab-3f62bb97ff33" >
 		<http:listener doc:name="Listener" doc:id="41b71927-2830-48d0-9f20-06a6fd97f1d0" config-ref="HTTP_Listener_config" path="/gittestb"/>
-		<logger level="INFO" doc:name="Logger" doc:id="f9020e89-2b69-4b39-ac9f-245c376606f6" />
 	</flow>
 </mule>
